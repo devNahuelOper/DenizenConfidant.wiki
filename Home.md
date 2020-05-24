@@ -3,12 +3,12 @@ Denizen Confidant, a clone of Resident Advisor is an application dedicated to al
 1. Hosting on Heroku (05/22/2020)
 
 2. New account creation, login
-Users can sign up, sign in, log out
-Registered users have the ability to purchase tickets through the site, as well as creating an artist page if the user is a performer.
+* Users can sign up, sign in, log out
+* Registered users have the ability to purchase tickets through the site, as well as creating an artist page if the user is a performer.
 
 3. Creating artist page
-Registered users can create their own page if they are a dj.
-Page can be populated with biography, music uploads, photos and any other means of promotion.
+* Registered users can create their own page if they are a dj.
+* Page can be populated with biography, music uploads, photos and any other means of promotion.
 
 4. Ticket purchasing
-Registered users may purchase tickets to shows/festivals. There will sometimes be special discounts.
+* Registered users may purchase tickets to shows/festivals. There will sometimes be special discounts.
