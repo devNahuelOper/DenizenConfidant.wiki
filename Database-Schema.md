@@ -15,7 +15,7 @@ Artists
 |id	      |   integer   |	not null
 |name     |    string    |	indexed, not null
 |bio     |	  text    |	
-|genre |	  string    |	not null
+|genre_id |	  integer    |	indexed, not null
 |performance |	  string    |	
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
@@ -27,6 +27,7 @@ Tracks
 |name     |    string    |	not null
 |album_id     |	  integer    |	indexed, not null
 |artist_id |	  integer    |	indexed, not null
+|genre_id |	  integer    |	indexed, not null
 |ord |	  integer   |	indexed, not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
@@ -37,6 +38,7 @@ Albums
 |id	      |   integer   |	not null
 |name     |    string    |	not null
 |artist_id |	  integer    |	indexed, not null
+|genre_id |	  integer    |	indexed, not null
 |year |	  integer   |	 not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
@@ -50,5 +52,14 @@ Events
 |venue |	  string    |	 not null
 |headliners |	  text   |	 not null
 |description |	  text   |	 
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
+
+Genres
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|id	      |   integer   |	not null
+|name     |    string    |	not null
+|description |	  text    |	not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
