@@ -14,7 +14,8 @@ Artists
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	indexed, not null
-|bio     |	  text    |	not null
+|bio     |	  text    |	
 |genre |	  string    |	not null
+|performance |	  string    |	
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
