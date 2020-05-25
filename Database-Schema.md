@@ -30,3 +30,13 @@ Tracks
 |ord |	  integer   |	indexed, not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
+
+Albums
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|id	      |   integer   |	not null
+|name     |    string    |	not null
+|artist_id |	  integer    |	indexed, not null
+|year |	  integer   |	 not null
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
