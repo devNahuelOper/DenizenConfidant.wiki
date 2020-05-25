@@ -40,3 +40,15 @@ Albums
 |year |	  integer   |	 not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
+
+Events
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|id	      |   integer   |	not null
+|name     |    string    |	not null
+|date |	  date   |	 not null
+|venue |	  string    |	 not null
+|headliners |	  text   |	 not null
+|description |	  text   |	 
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
