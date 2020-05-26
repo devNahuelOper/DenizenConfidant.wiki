@@ -43,6 +43,15 @@ Albums
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
+Genres
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|id	      |   integer   |	not null
+|name     |    string    |	not null
+|description |	  text    |	not null
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
+
 Events
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
@@ -55,11 +64,13 @@ Events
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Genres
+Venues
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	not null
-|description |	  text    |	not null
+|address |	  string  |	 not null
+|door_policy |	  string    |	 
+|description |	  text   |	 
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
