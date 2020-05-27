@@ -48,6 +48,14 @@ Genres
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
+Bookings
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|event_id	      |   integer   |	not null
+|user_id    |    integer    |	not null
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
+
 ----------------
 **BONUS**
 ----------------
