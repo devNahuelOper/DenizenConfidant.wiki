@@ -20,9 +20,10 @@ Artists
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	indexed, not null
+|user_id	      |   integer   |	not null
 |bio     |	  text    |	
 |genre_id |	  integer    |	indexed, not null
-|performance |	  string    |	
+|upcoming_events |	  string    |	
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
