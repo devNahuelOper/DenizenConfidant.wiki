@@ -48,6 +48,10 @@ Genres
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
+----------------
+**BONUS**
+----------------
+
 Albums
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
@@ -65,8 +69,6 @@ Tracks
 |id	      |   integer   |	not null
 |name     |    string    |	not null
 |album_id     |	  integer    |	indexed, not null
-|artist_id |	  integer    |	indexed, not null
-|genre_id |	  integer    |	indexed, not null
 |ord |	  integer   |	indexed, not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
