@@ -1,0 +1,52 @@
+{
+  entities: {
+    events: {
+      1: {
+        id: 1,
+        name: "Tomorrowland",
+        date: 07/23/20,
+        location: "Boom, Antwerp, Belgium",
+        venue: "PRC de Schorre",
+        headliners: "Eric Prydz", "Armin Van Buuren", "Tiesto"
+      },
+      2: {
+        id: 2,
+        name: "Ultra",
+        date: 03/26/20,
+        location: "Miami, United States",
+        venue: "Bayfront Park",
+        headliners: "Deadmau5", "Gessaffelstein", "Kayzo"
+      },
+      3: {
+        id: 3,
+        name: "Transmission",
+        date: 10/26/20,
+        location: "Prague, Czechia",
+        venue: "O2 Arena",
+        headliners: "Cosmic Gate", "Paul Van Dyk", "Above and Beyond"
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "crave2rave",
+        first_name: Joel,
+        last_name: Zimmerman,       
+      },
+      25: {
+        id: 25,
+        username: "OpusMagnus78",
+        first_name: Eric,
+        last_name: Prydz, 
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    eventSearch: ["Must enter location and/or date"],
+  },
+  session: { currentUserId: 25 }
+}
