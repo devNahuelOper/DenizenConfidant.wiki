@@ -14,7 +14,6 @@ Users
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-
 Artists
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
@@ -27,15 +26,25 @@ Artists
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Tracks
+Events
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	not null
-|album_id     |	  integer    |	indexed, not null
-|artist_id |	  integer    |	indexed, not null
-|genre_id |	  integer    |	indexed, not null
-|ord |	  integer   |	indexed, not null
+|date |	  date   |	 not null
+|venue |	  string    |	 not null
+|location |	  string   |	 not null
+|headliners |	  text   |	 not null
+|description |	  text   |	 
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
+
+Genres
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|id	      |   integer   |	not null
+|name     |    string    |	not null
+|description |	  text    |	not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
@@ -50,24 +59,15 @@ Albums
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Genres
+Tracks
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	not null
-|description |	  text    |	not null
-|created_at    |   datetime  |	not null
-|updated_at    |	  datetime  |	not null
-
-Events
-|column name  |	 data type  | 	details  
-|-------------|-------------|------------------
-|id	      |   integer   |	not null
-|name     |    string    |	not null
-|date |	  date   |	 not null
-|venue |	  string    |	 not null
-|headliners |	  text   |	 not null
-|description |	  text   |	 
+|album_id     |	  integer    |	indexed, not null
+|artist_id |	  integer    |	indexed, not null
+|genre_id |	  integer    |	indexed, not null
+|ord |	  integer   |	indexed, not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
