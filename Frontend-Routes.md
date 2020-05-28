@@ -1,7 +1,17 @@
 ## Components
 *  Root
    * App
-      * NavBar
+     * Header
+        * UserBar
+          * Login/Register
+          * Music Jobs
+          * Basket
+        * NavBar
+          * Logo
+          * Magazine
+          * Listings
+          * Music
+          * Search
       * main component
       * Footer
       * Routes
