@@ -1,4 +1,4 @@
-Users
+**Users**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -14,7 +14,7 @@ Users
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-DJS
+**DJS**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -26,7 +26,7 @@ DJS
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Events
+**Events**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -39,7 +39,7 @@ Events
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Genres
+**Genres**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -48,7 +48,7 @@ Genres
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Bookings
+**Bookings**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |event_id	      |   integer   |	not null
@@ -60,7 +60,7 @@ Bookings
 **BONUS**
 ----------------
 
-Albums
+**Albums**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -71,7 +71,7 @@ Albums
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Tracks
+**Tracks**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
@@ -81,7 +81,7 @@ Tracks
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-Venues
+**Venues**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
