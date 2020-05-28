@@ -11,3 +11,7 @@
   * Main(index) page
 * /login
   * SessionForm
+* /signup
+  * SessionForm
+* users/:user_id
+  * ProfileComponent
