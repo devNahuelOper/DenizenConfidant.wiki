@@ -16,3 +16,10 @@
 * POST /api/events - creates an event
 * PATCH /api/events/:id - edits an event
 * DELETE /api/events/:id - removes an event
+
+**DJs**
+* GET /api/djs - returns list of top 1,000 DJs
+* GET /api/djs/:id - returns page of specified dj
+* POST /api/djs - creates a dj page
+* PATCH /api/djs/:id - edits a dj page
+* DELETE /api/djs/:id - removes a dj page
