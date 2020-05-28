@@ -15,3 +15,9 @@
   * SessionForm
 * users/:user_id
   * ProfileComponent
+* /events/new
+  * EventForm
+* /events/:eventId
+  * EventShow
+* /events/:eventId/edit
+  * EventForm
