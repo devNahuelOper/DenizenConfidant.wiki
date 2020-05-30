@@ -21,6 +21,7 @@
            * Calendar (5-day span)
         * News
         * Music
+        * DJCharts
      * Footer
      * Routes
 
