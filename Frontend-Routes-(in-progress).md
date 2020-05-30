@@ -15,6 +15,12 @@
      * Main Component
         * EventsBar
            * Calendar (5-day span)
+        * TodayEvents
+        * PopularEvents
+        * MagazineBar
+           * Calendar (5-day span)
+        * News
+        * Music
      * Footer
      * Routes
 
