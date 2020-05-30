@@ -40,3 +40,9 @@
   * EventShow
 * /events/:eventId/edit
   * EventForm
+* /artists/new
+  * ArtistForm
+* /artists/:artistId
+  * ArtistShow
+* /artist/:artistId/edit
+  * ArtistForm
