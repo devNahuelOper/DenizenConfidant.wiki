@@ -12,13 +12,15 @@
           * Listings
           * Music
           * Search
-      * main component
-      * Footer
-      * Routes
+        * EventsBar
+          * Calendar (5-day span)
+     * Main Component
+     * Footer
+     * Routes
 
 ##  Routes
 * /
-  * Main(index) page
+  * splash page
 * /login
   * SessionForm
 * /signup
