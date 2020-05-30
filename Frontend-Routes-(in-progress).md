@@ -3,18 +3,18 @@
    * App
      * Header
         * UserBar
-          * Login/Register
-          * Music Jobs
-          * Basket
+           * Login/Register
+           * Music Jobs
+           * Basket
         * NavBar
-          * Logo
-          * Magazine
-          * Listings
-          * Music
-          * Search
-        * EventsBar
-          * Calendar (5-day span)
+           * Logo
+           * Magazine
+           * Listings
+           * Music
+           * Search
      * Main Component
+        * EventsBar
+           * Calendar (5-day span)
      * Footer
      * Routes
 
