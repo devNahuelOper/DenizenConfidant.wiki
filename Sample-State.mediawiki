@@ -40,6 +40,20 @@
         last_name: Prydz, 
       }
     },
+  artists: {
+      13: {
+        id: 13,
+        name: "Noisuf-X",
+        genre: Techno,
+        upcoming_events: event date(s),       
+      },
+      14: {
+        id: 14,
+        name: "Deadmau5",
+        genre: Deep House,
+        upcoming_events: event date(s),       
+      }
+    },
   },
   ui: {
     loading: true/false
