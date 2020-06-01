@@ -27,33 +27,42 @@
       }
     },
     users: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         username: "stereoFidelity5",
         first_name: Joel,
         last_name: Zimmerman,       
       },
-      25: {
-        id: 25,
+      2: {
+        id: 2,
         username: "OpusMagnus78",
         first_name: Eric,
         last_name: Prydz, 
       }
     },
   artists: {
-      13: {
-        id: 13,
+      1: {
+        id: 1,
         name: "Noisuf-X",
         genre: Techno,
         upcoming_events: event date(s),       
       },
-      14: {
-        id: 14,
+      2: {
+        id: 2,
         name: "Deadmau5",
         genre: Deep House,
         upcoming_events: event date(s),       
       }
-    },
+  },
+  bookings: {
+      1: {
+        event_id: 1,
+        artist_id: 1,     
+      },
+      2: {
+        event_id: 2,
+        artist_id: 2,     
+      },
   },
   ui: {
     loading: true/false
