@@ -14,14 +14,14 @@
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
-**DJs**
+**Artists**
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
 |name     |    string    |	indexed, not null
 |user_id	      |   integer   |	not null
 |bio     |	  text    |	
-|genre_id |	  integer    |	indexed, not null
+|genre |	  string    |	not null
 |upcoming_events |	  string    |	
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
