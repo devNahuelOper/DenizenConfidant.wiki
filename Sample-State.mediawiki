@@ -40,7 +40,7 @@
         last_name: Prydz, 
       }
     },
-  artists: {
+  djs: {
       1: {
         id: 1,
         name: "Noisuf-X",
@@ -57,11 +57,11 @@
   bookings: {
       1: {
         event_id: 1,
-        artist_id: 1,     
+        dj_id: 1,     
       },
       2: {
         event_id: 2,
-        artist_id: 2,     
+        dj_id: 2,     
       },
   },
   ui: {
