@@ -3,7 +3,8 @@
 ## API Endpoints
 ## `users`
  - `GET /api/users/:id` - returns the user's profile page
- - `POST /api/users` - sign up
+ - `POST /api/users` - sign up, create a profile page
+ - `PATCH /api/users/:id` - edit user profile
  - `DELETE /api/users/:id` - close account. 
 
 ## `session`
