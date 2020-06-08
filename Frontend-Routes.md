@@ -34,9 +34,13 @@
   * ArtistForm
 * /artists/:artistId
   * ArtistShow
-* /artist/:artistId/edit
+* /artists/:artistId/edit
   * ArtistEditForm
 * /bookings
   * BookingIndex
 * /bookings/new
   * BookingForm
+* /bookings/:bookingId
+  * BookingShow
+* /bookings/:bookingId/edit
+  * BookingEditForm
