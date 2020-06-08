@@ -28,9 +28,11 @@
   * EventShow
 * /events/:eventId/edit
   * EventForm
+* /artists
+  * ArtistIndex
 * /artists/new
   * ArtistForm
 * /artists/:artistId
   * ArtistShow
 * /artist/:artistId/edit
-  * ArtistForm
+  * ArtistEditForm
