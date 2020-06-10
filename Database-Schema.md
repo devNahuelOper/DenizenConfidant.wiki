@@ -22,7 +22,6 @@
 |user_id	      |   integer   |	not null
 |bio     |	  text    |	
 |genre |	  string    |	not null
-|upcoming_events |	  string    |	
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
