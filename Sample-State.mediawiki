@@ -44,14 +44,14 @@
       1: {
         id: 1,
         name: "Noisuf-X",
-        genre: Techno,
-        upcoming_events (array of event_ids): [1,2,3],       
+        genre: Techno Industrial,
+        nationality: 🇩🇪Germany,       
       },
       2: {
         id: 2,
         name: "Deadmau5",
-        genre: Deep House,
-        upcoming_events (array of event_ids): [4,5,6],       
+        genre: Deep-House Progressive-House Techno,
+        nationality: 🇨🇦Canada,       
       }
   },
   bookings: {
