@@ -18,6 +18,10 @@ Denizen Confidant, a clone of Resident Advisor is an application dedicated to al
 * Each DJ Show page renders unique background image & 3-6 playable songs.
 * Create DJ form **. Enhanced image preview showing user minified version of what their DJ Show page would look like.
 
+5. Genres 
+* Genre Index with clickable links to respective Genre Show pages.
+* Each Genre Show page includes associated DJs list of clickable links to DJ Show pages.
+
 5. Search artists and events (1 - 2 days)
 * Users can search for artist by name, country of origin or genre.
 * Users can search for events by title, date, location, genre(s), artists
