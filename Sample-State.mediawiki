@@ -34,7 +34,7 @@
         headliners: ["Cosmic Gate", "Paul Van Dyk", "Above and Beyond" ...]
       }
     },
-  djs: {
+    djs: {
       1: {
         id: 1,
         name: "Noisuf-X",
