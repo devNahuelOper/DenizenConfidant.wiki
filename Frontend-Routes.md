@@ -37,10 +37,10 @@
   * UpdateEventForm
 * /djs
   * DjIndex
-* /djs/new
-  * DjForm
 * /djs/:djId
   * DjShow
+* /djs/new
+  * CreateDjForm
 * /genres
   * GenreIndex
 * /genres/:genreId
