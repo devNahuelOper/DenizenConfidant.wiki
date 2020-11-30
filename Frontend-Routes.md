@@ -18,32 +18,34 @@
      * Footer
 ##  Routes
 * /
-  * splash page
+  * SplashPage
 * /login
-  * SessionForm
+  * LoginForm
 * /signup
-  * SessionForm
+  * SignupForm
 * users/:user_id
-  * ProfileComponent
-* /events/new
-  * EventForm
+  * UserProfile
+* users/:user_id/events
+  * UserEvents
+* /events
+  * EventIndex
 * /events/:eventId
   * EventShow
+* /events/new
+  * CreateEventForm
 * /events/:eventId/edit
-  * EventForm
-* /artists
-  * ArtistIndex
-* /artists/new
-  * ArtistForm
-* /artists/:artistId
-  * ArtistShow
-* /artists/:artistId/edit
-  * ArtistEditForm
-* /bookings
-  * BookingIndex
-* /bookings/new
-  * BookingForm
-* /bookings/:bookingId
-  * BookingShow
-* /bookings/:bookingId/edit
-  * BookingEditForm
+  * UpdateEventForm
+* /djs
+  * DjIndex
+* /djs/new
+  * DjForm
+* /djs/:djId
+  * DjShow
+* /genres
+  * GenreIndex
+* /genres/:genreId
+  * GenreShow
+* /news/:newsId
+  * NewsShow
+* /search
+  * SearchPage
