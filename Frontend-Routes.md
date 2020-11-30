@@ -4,11 +4,14 @@
      * Header
         * UserBar
            * Login/Register
-           * Music Jobs
-           * Basket
+           * My Profile
+           * My Events
+           * Logout
         * NavBar
-           * Logo
-           * Music
+           * Logo - Home Button
+           * DJs
+           * Events
+           * Genres
            * Search
      * Main Component
        
