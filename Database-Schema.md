@@ -18,8 +18,8 @@
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |id	      |   integer   |	not null
-|name     |    string    |	indexed, not null
-|user_id	      |   integer   |	not null
+|name     |    string    |	 not null
+|nationality	      |   string   |
 |bio     |	  text    |	
 |genre |	  string    |	not null
 |created_at    |   datetime  |	not null
@@ -34,7 +34,8 @@
 |venue |	  string    |	 not null
 |location |	  string   |	 not null
 |headliners |	  text   |	 not null
-|description |	  text   |	 
+|description |	  text   |	
+|user_id	      |   integer   |	indexed 
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
@@ -44,14 +45,6 @@
 |id	      |   integer   |	not null
 |name     |    string    |	not null
 |description |	  text    |	not null
-|created_at    |   datetime  |	not null
-|updated_at    |	  datetime  |	not null
-
-**Bookings**
-|column name  |	 data type  | 	details  
-|-------------|-------------|------------------
-|event_id	      |   integer   |	not null
-|dj_id    |    integer    |	not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
