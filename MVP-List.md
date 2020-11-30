@@ -1,6 +1,6 @@
 Denizen Confidant, a clone of Resident Advisor is an application dedicated to all things EDM (Electronic Dance Music). Users can peruse the pages of thousands upon thousands of DJs/producers, which contain items such as detailed biographies, new and old tracks, upcoming performances and more!
 
-1. Hosting on Heroku
+1. Hosting on Heroku and AWS
 
 2. User 
 * Users can sign up, log in, log out
@@ -22,10 +22,10 @@ Denizen Confidant, a clone of Resident Advisor is an application dedicated to al
 * Genre Index with clickable links to respective Genre Show pages.
 * Each Genre Show page includes associated DJs list of clickable links to DJ Show pages.
 
-5. Search artists and events (1 - 2 days)
-* Users can search for artist by name, country of origin or genre.
-* Users can search for events by title, date, location, genre(s), artists
+6. Search 
+* Users can search for DJs, Events or Genres.
+* Result dropdown updates upon any search-term edit.
 
-6. Production readMe (0.5 days)
+7. Production readMe 
 
 ** _For registered users only (enforced via ProtectedRoute)_
