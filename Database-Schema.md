@@ -46,6 +46,7 @@
 |id	      |   integer   |	not null
 |name     |    string    |	not null
 |description |	  text    |	not null
+|artists |	  text    |	default: [], array: true
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
@@ -53,9 +54,9 @@
 |column name  |	 data type  | 	details  
 |-------------|-------------|------------------
 |title	      |   string   |	not null
-|blurb    |    string    |	not null
-|author    |    string    |	not null
-|category    |    string    |	not null
+|blurb    |    string    |	
+|author    |    string    |	
+|category    |    string    |	
 |body    |    text    |	not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
