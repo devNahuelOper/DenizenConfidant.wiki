@@ -33,35 +33,28 @@
         first_name: Joel,
         last_name: Zimmerman,       
       },
-      2: {
-        id: 2,
-        username: "OpusMagnus78",
-        first_name: Eric,
-        last_name: Prydz, 
-      }
-    },
   djs: {
       1: {
         id: 1,
         name: "Noisuf-X",
-        genre: Techno Industrial,
-        nationality: 🇩🇪Germany,       
+        genre: "Techno Industrial",
+        nationality: "🇩🇪Germany",       
       },
       2: {
         id: 2,
         name: "Deadmau5",
-        genre: Deep-House Progressive-House Techno,
-        nationality: 🇨🇦Canada,       
+        genre: "Deep-House Progressive-House Techno",
+        nationality: "🇨🇦Canada",       
       }
   },
-  bookings: {
+  genres: {
       1: {
-        event_id: 1,
-        dj_id: 1,     
+        name: "Techno",
+        djs: ["Gesaffelstein", "Noisuf-X" ...],     
       },
       2: {
-        event_id: 2,
-        dj_id: 2,     
+        name: "Trance",
+        djs: ["Eric Prydz", "Markus Schulz" ...],     
       },
   },
   ui: {
