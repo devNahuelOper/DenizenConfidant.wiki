@@ -7,7 +7,7 @@
         date: 07/23/20,
         location: "Boom, Antwerp, Belgium",
         venue: "PRC de Schorre",
-        headliners: "Eric Prydz", "Armin Van Buuren", "Tiesto"
+        headliners: ["Eric Prydz", "Armin Van Buuren", "Tiesto" ...]
       },
       2: {
         id: 2,
@@ -15,7 +15,7 @@
         date: 03/26/20,
         location: "Miami, United States",
         venue: "Bayfront Park",
-        headliners: "Deadmau5", "Gessaffelstein", "Kayzo"
+        headliners: ["Deadmau5", "Gessaffelstein", "Kayzo" ...]
       },
       3: {
         id: 3,
@@ -23,7 +23,7 @@
         date: 10/26/20,
         location: "Prague, Czechia",
         venue: "O2 Arena",
-        headliners: "Cosmic Gate", "Paul Van Dyk", "Above and Beyond"
+        headliners: ["Cosmic Gate", "Paul Van Dyk", "Above and Beyond" ...]
       }
     },
     users: {
