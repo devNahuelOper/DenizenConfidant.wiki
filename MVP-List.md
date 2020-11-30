@@ -2,21 +2,26 @@ Denizen Confidant, a clone of Resident Advisor is an application dedicated to al
 
 1. Hosting on Heroku
 
-2. New account creation, login (1 - 2 days)
-* Users can sign up, sign in, log out
+2. User 
+* Users can sign up, log in, log out
 * Prospective users can demo a login
+* User can view their profile page, containing a calendar w/ any created events
+* User Events page where user can view, update or delete event(s).
 
-3. Creating Events (2 - 3 days)
-* Registered users/promoters can post events
-* Events can be edited/deleted
+3. Events 
+* Event index and show pages. Headliners that are also DJs in the database are clickable links to Dj show pages.
+* Create Event form **
+* Update Event form **
 
-4. Creating artist page (2 - 3 days)
-* Registered users can create their own page if they are a DJ.
-* Artists can write their biography.
-* Artists can upload their music + photos.
+4. DJs 
+* DJ Index contains 100 clickable links to respective DJ Show pages.
+* Each DJ Show page renders unique background image & 3-6 playable songs.
+* Create DJ form **
 
 5. Search artists and events (1 - 2 days)
 * Users can search for artist by name, country of origin or genre.
 * Users can search for events by title, date, location, genre(s), artists
 
 6. Production readMe (0.5 days)
+
+** _For registered users only (enforced via ProtectedRoute)_
