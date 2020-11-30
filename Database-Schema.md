@@ -11,6 +11,7 @@
 |language    |	  string    |	not null
 |birthday     |	  date    |	not null
 |gender    |	  string    |	not null
+|events    |    text    |	default: [], array: true
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
@@ -45,6 +46,17 @@
 |id	      |   integer   |	not null
 |name     |    string    |	not null
 |description |	  text    |	not null
+|created_at    |   datetime  |	not null
+|updated_at    |	  datetime  |	not null
+
+**News**
+|column name  |	 data type  | 	details  
+|-------------|-------------|------------------
+|title	      |   string   |	not null
+|blurb    |    string    |	not null
+|author    |    string    |	not null
+|category    |    string    |	not null
+|body    |    text    |	not null
 |created_at    |   datetime  |	not null
 |updated_at    |	  datetime  |	not null
 
