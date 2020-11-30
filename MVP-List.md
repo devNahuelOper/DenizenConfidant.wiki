@@ -10,13 +10,13 @@ Denizen Confidant, a clone of Resident Advisor is an application dedicated to al
 
 3. Events 
 * Event index and show pages. Headliners that are also DJs in the database are clickable links to Dj show pages.
-* Create Event form **
-* Update Event form **
+* Create Event form **. User can preview event image + choice of uploading file or external url. 
+* Update Event form **. Same image features as Create Event.
 
 4. DJs 
 * DJ Index contains 100 clickable links to respective DJ Show pages.
 * Each DJ Show page renders unique background image & 3-6 playable songs.
-* Create DJ form **
+* Create DJ form **. Enhanced image preview showing user minified version of what their DJ Show page would look like.
 
 5. Search artists and events (1 - 2 days)
 * Users can search for artist by name, country of origin or genre.
