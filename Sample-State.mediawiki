@@ -1,5 +1,13 @@
 {
   entities: {
+   users: {
+      1: {
+        id: 42,
+        username: "stereoFidelity5",
+        first_name: Joel,
+        last_name: Zimmerman,       
+      },
+    },
     events: {
       1: {
         id: 1,
@@ -26,13 +34,6 @@
         headliners: ["Cosmic Gate", "Paul Van Dyk", "Above and Beyond" ...]
       }
     },
-    users: {
-      1: {
-        id: 1,
-        username: "stereoFidelity5",
-        first_name: Joel,
-        last_name: Zimmerman,       
-      },
   djs: {
       1: {
         id: 1,
