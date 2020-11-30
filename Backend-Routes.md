@@ -16,8 +16,13 @@
 - `PATCH /api/events/:id` - edits an event
 - `DELETE /api/events/:id` - removes an event
 
-## `DJs`
+## `djs`
 
-- `GET /api/djs` - returns list of top 1,000 DJs
+- `GET /api/djs` - returns index of 100 Djs
 - `GET /api/djs/:id` - returns page of specified dj
 - `POST /api/djs` - creates a dj page
+
+## `genres`
+
+- `GET /api/genres`- returns all genres
+- `GET /api/genres/:id` - returns specific genre
